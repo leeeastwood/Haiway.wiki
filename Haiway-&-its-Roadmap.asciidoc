@@ -1,1 +1,40 @@
-Welcome to the Haiway wiki!
+Haiway：an RTOS for Edge Computing 
+
+Microkernel RTOS with Virtualization and SMP support for ARMv8-A, ARMv7, RISC-V
+
+What is Haiway
+Haiway is a real-time priority-based microkernel RTOS with virtualization support for ARMv8-A that provides the trusted reliability and performance for embedded system while also allowing multiple operating systems to safely co-exist on the same System on Chip (SoC).
+
+Minos defines a device hypervisor reference stack and an architecture for running multiple software subsystems, managed securely, on a consolidated system by means of a virtual machine manager. Minos can be used as a Type 1 reference hypervisor stack, running directly on the bare-metal hardware, and is suitable for a variety of IoT and embedded device solutions. Minos addresses the gap that currently exists between datacenter hypervisors, and hard partitioning hypervisors. The hypervisor architecture partitions the system into different functional domains, with carefully selected guest OS sharing optimizations for IoT and embedded devices.
+
+Minos is also designed as a real-time priority-based microkernel RTOS that support SMP, currently support ARMv8-A, But can be easily ported to other platforms and architectures like Cortex-M MCU.
+
+Supported hardware
+ Marvell espressobin
+
+ Raspberry 3B
+
+ Raspberry 4
+
+ Khadas VIM3
+
+Minos can be easily ported to other armv8-a based platform.
+
+Supported OSes
+ Linux
+ Ubuntu
+ Android
+ zephyr
+ XNU (ios kernel)
+Documentation
+We will have various README files in the Documents subdirectory. Please refer Documents/000-INDEX for a list of what is contained in each file or sub-directory.
+
+Documents/001-Build_Minos.md
+Documents/002-Test_Minos_on_Raspberry_4.md
+Documents/003-Test_Minos_on_Khadas_VIM3.md
+Documents/004-Test_Minos_on_ARM_FVP.md
+Documents/005-Test_IOS_kernel_using_Minos_on_VIM3.md
+Documents/006-How_to_use_mvm_create_guest_VM.md
+Documents/007-How_to_create_Native_VM.md
+Documents/008-Developer_Guide.md
+Documents/009-Test_Minos_on_Raspberry_3B.md
